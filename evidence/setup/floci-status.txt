@@ -1,0 +1,9 @@
+Floci GCP Status
+
+  Container:  floci-gcp  running
+  Image:      floci/floci-gcp:latest
+  Ports:      4588->4588/tcp
+  Endpoint:   http://localhost:4588
+  Reachable:  yes
+  Version:    0.13.0
+  Edition:    community
