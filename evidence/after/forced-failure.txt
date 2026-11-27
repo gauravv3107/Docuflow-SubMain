@@ -1,0 +1,2 @@
+{"timestamp": "2026-11-27T07:30:51.280064+00:00", "severity": "INFO", "stage": "process", "file_id": "2740af5ab7534b38899d52005a90f66c", "outcome": "Failed", "component": "processor", "integration": "simulated", "error_code": "CONTROLLED_FAILURE", "attempt_id": "20b17f6785a041e19870ad9f1a9f3941", "duration_ms": 2}
+Controlled worker failure reached Failed with matching history code.

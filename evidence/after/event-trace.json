@@ -1,0 +1,38 @@
+{
+  "file_id": "3aa0dd112f314dc683079f20b8718a64",
+  "generation": "1795764491684",
+  "history": [
+    {
+      "attempt_id": "462e19d7b22347aa9623eadf76bde4cb",
+      "error_code": null,
+      "outcome": "Received",
+      "stage": "Received",
+      "timestamp": "2026-11-27T07:28:11.674258+00:00",
+      "trigger": "upload-event"
+    },
+    {
+      "attempt_id": "462e19d7b22347aa9623eadf76bde4cb",
+      "error_code": null,
+      "outcome": "Validating",
+      "stage": "Validating",
+      "timestamp": "2026-11-27T07:28:11.699473+00:00",
+      "trigger": "upload-event"
+    },
+    {
+      "attempt_id": "462e19d7b22347aa9623eadf76bde4cb",
+      "error_code": null,
+      "outcome": "Validated",
+      "stage": "Validated",
+      "timestamp": "2026-11-27T07:28:11.714267+00:00",
+      "trigger": "upload-event"
+    },
+    {
+      "attempt_id": "462e19d7b22347aa9623eadf76bde4cb",
+      "error_code": null,
+      "outcome": "Processed",
+      "stage": "Processed",
+      "timestamp": "2026-11-27T07:28:11.719360+00:00",
+      "trigger": "upload-event"
+    }
+  ]
+}

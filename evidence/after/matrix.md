@@ -1,0 +1,27 @@
+# Local verification results
+
+- **Unauthorized** Passed — Unauthenticated document list requires login
+- **CSRF** Passed — Missing token rejected
+- **T01** Passed — ['Received', 'Validating', 'Validated', 'Processed']
+- **T02** Passed — Wrong MIME and extension returned 415
+- **Empty file** Passed — 0-byte PDF returned 400
+- **T03** Passed — 413 and unchanged metadata count
+- **T04** Passed — Identical document and history after same-event delivery
+- **corrupt** Passed — INVALID_STRUCTURE
+- **encrypted** Passed — ENCRYPTED
+- **zero** Passed — PAGE_COUNT
+- **signature** Passed — INVALID_SIGNATURE
+- **T06** Passed — Detail returned Processed
+- **Download** Passed — Byte-identical authenticated download with nosniff header
+- **Reprocess** Passed — New attempt preserves history
+- **Duplicate content** Passed — Equal digest with independent ID
+- **Delete** Passed — Deleted failed record
+- **JS and embedded warnings** Passed — ['has_embedded_files', 'has_javascript']
+- **Path traversal** Passed — uploads/a3c2ceb86d0b4ebc9476c6ac16f79c4a/b57e2321912846b79c5d4fe21f80a992.pdf
+- **Duplicate filename** Passed — Independent IDs and storage keys for matching filenames
+- **Query filter validation** Passed — valid=2, invalid_status=400
+- **Upload rate limit** Passed — [415, 415, 415, 415, 415, 415, 415, 415, 415, 415, 429]
+- **Login rate limit** Passed — 5 failed attempts -> 401; 6th and subsequent valid attempt -> 429
+- **T05** Passed — Forced worker failure produced Failed state, CONTROLLED_FAILURE history and structured failure log.
+- **T07** Passed — Scanned API and processor output; 22 structured entries passed allowlist, filename, and secret sentinel checks.
+- **T08** Passed — Five integration claims linked to local evidence; Cloud Run marked Simulated.
